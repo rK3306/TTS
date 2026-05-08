@@ -5,7 +5,7 @@ import edge_tts
 import os
 
 # --- 配置区域 ---
-INPUT_FILE = "./resource/2023_12_1/D.txt"  # 你的文本文件路径
+INPUT_FILE = "./resource/2023_12_2/B.txt"  # 你的文本文件路径
 OUTPUT_FILE = ".mp3"    # 输出的音频路径
 VOICE = "en-US-AriaNeural"    # 发音人 (推荐: en-US-AriaNeural, en-US-GuyNeural)
 RATE = "+0%"                  # 语速控制 (例如: +10%, -5%
